@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FloatChat Web MVP</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-gradient-to-b from-sky-200 to-blue-500 min-h-screen flex flex-col">
+  <header class="bg-blue-800 text-white py-4 text-center text-2xl font-bold shadow-lg">🌊 FloatChat MVP</header>
+
+  <nav class="flex justify-center space-x-4 bg-blue-700 py-2 text-white">
+    <button class="tab-btn" data-tab="ocean">Ocean Data</button>
+    <button class="tab-btn" data-tab="chat">AI Chat</button>
+    <button class="tab-btn" data-tab="market">Marketplace</button>
+    <button class="tab-btn" data-tab="medical">Medical</button>
+    <button class="tab-btn" data-tab="about">About</button>
+  </nav>
+
+  <main class="flex-1 p-4">
+    <section id="ocean" class="tab-content">
+      <h2 class="text-xl font-semibold mb-4">🌊 Ocean Data Discovery</h2>
+      <div id="floatCards" class="grid sm:grid-cols-2 md:grid-cols-3 gap-4"></div>
+    </section>
+
+    <section id="chat" class="tab-content hidden">
+      <h2 class="text-xl font-semibold mb-4">💬 AI Chat Assistant</h2>
+      <div id="chatBox" class="border bg-white rounded-lg shadow-md p-4 h-80 overflow-y-auto"></div>
+      <div class="flex mt-2">
+        <input id="userInput" class="flex-1 border rounded-l-lg p-2" placeholder="Ask something..." />
+        <button id="sendBtn" class="bg-blue-600 text-white px-4 rounded-r-lg">Send</button>
+      </div>
+    </section>
+
+    <section id="market" class="tab-content hidden">
+      <h2 class="text-xl font-semibold mb-4">🎣 Fishermen Marketplace</h2>
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
+        <div class="bg-white p-4 rounded-lg shadow">Fishing Net - In Stock</div>
+        <div class="bg-white p-4 rounded-lg shadow">Boat Engine - Sold Out</div>
+        <div class="bg-white p-4 rounded-lg shadow">Life Jacket - In Stock</div>
+      </div>
+    </section>
+
+    <section id="medical" class="tab-content hidden">
+      <h2 class="text-xl font-semibold mb-4">⛑️ Medical Emergency Guide</h2>
+      <ul class="list-disc ml-5 text-white">
+        <li>Contact Coast Guard: 1554</li>
+        <li>Stay Calm and Provide First Aid</li>
+        <li>Use Clean Cloth to Stop Bleeding</li>
+      </ul>
+    </section>
+
+    <section id="about" class="tab-content hidden text-white">
+      <h2 class="text-xl font-semibold mb-2">About FloatChat</h2>
+      <p>A prototype for interactive ocean awareness, marine protection, and real-time floating chat experiences.</p>
+    </section>
+  </main>
+
+  <footer class="bg-blue-800 text-white text-center py-2 text-sm">© 2025 FloatChat MVP</footer>
+  <script src="main.js"></script>
+</body>
+</html>

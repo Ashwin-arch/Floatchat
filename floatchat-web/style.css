@@ -1,0 +1,7 @@
+body { font-family: 'Inter', sans-serif; }
+.tab-btn { padding: 0.5rem 1rem; border-radius: 0.5rem; transition: background 0.2s; }
+.tab-btn:hover { background: rgba(255,255,255,0.2); }
+.active-tab { background: rgba(255,255,255,0.3); }
+.chat-bubble { max-width: 70%; padding: 0.5rem 1rem; margin-bottom: 0.5rem; border-radius: 1rem; }
+.chat-user { background: #2563eb; color: white; align-self: flex-end; }
+.chat-ai { background: #e0f2fe; color: #111; align-self: flex-start; }
